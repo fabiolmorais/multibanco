@@ -1,0 +1,53 @@
+multitenancy:
+  datasources:
+    aplicacao:
+      url: jdbc:postgresql://localhost:5432/aplicacao
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    vida-dev:
+      url: jdbc:postgresql://localhost:5432/vida_dev
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    vida-prod:
+      url: jdbc:postgresql://localhost:5432/vida_prod
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    vida-qa:
+      url: jdbc:postgresql://localhost:5432/vida_qa
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    garantias-dev:
+      url: jdbc:postgresql://localhost:5432/garantias_dev
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    garantia-prod:
+      url: jdbc:postgresql://localhost:5432/garantias_prod
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+    garantia-qa:
+      url: jdbc:postgresql://localhost:5432/garantias_qa
+      username: admin
+      password: admin123
+      driver-class-name: org.postgresql.Driver
+
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
